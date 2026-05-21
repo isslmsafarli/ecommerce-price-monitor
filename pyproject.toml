@@ -1,0 +1,24 @@
+[project]
+name = "ecommerce-price-monitor"
+version = "0.1.0"
+description = "Playwright-based e-commerce price monitor with snapshot history and change detection."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.44.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+price-monitor = "ecommerce_price_monitor.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
